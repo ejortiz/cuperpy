@@ -12,9 +12,9 @@ def compute_filtration(image: torch.Tensor):
     Returns:
         dict with keys:
             'vertices': (H, W) tensor
-            'h_edges': (H, W-1) tensor  # horizontal edges
-            'v_edges': (H-1, W) tensor  # vertical edges
-            'squares': (H-1, W-1) tensor  # 2-cells
+            'h_edges': (H, W-1) tensor # horizontal edges
+            'v_edges': (H-1, W) tensor # vertical edges
+            'squares': (H-1, W-1) tensor # 2-cells
     """
     assert image.dim() == 2, "Only 2D grayscale images supported"
 
