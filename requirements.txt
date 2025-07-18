@@ -1,5 +1,6 @@
 numpy
 pandas
+pytest
 
 --extra-index-url https://download.pytorch.org/whl/cu128
 --pre
